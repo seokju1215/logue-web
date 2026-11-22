@@ -140,3 +140,12 @@ img {
 .back-button:hover {
   background-color: #333;
 }
+
+/* 루트(회사 소개) 화면: 모바일 프레임 해제 */
+@media (min-width: 768px) {
+  .app-container.app-container--full {
+    max-width: none;
+    box-shadow: none;
+    border-radius: 0;
+  }
+}
